@@ -1,4 +1,4 @@
-# proper-bounded-types
+# Rust Bounded Types
 
 Strings and integers with bounds in their type. Out-of-range constants are compile errors; runtime values are checked on conversion.
 
